@@ -2,7 +2,40 @@ This page is a guide on how to use ControlNet's Web API.
 
 You need to pass parameters to ControlNet script, when you use [A1111's txt2img/img2img generation API](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API).
 
-Here is an example payload in Python:
+## List all available preprocessors example
+```python
+modules = requests.get("http://localhost:7860/controlnet/module_list").json()["module_list"]
+"""
+ [
+    "None",
+    "softedge_pidinet",
+    "shuffle",
+    "seg_ofade20k",
+    "scribble_pidinet",
+    "reference_only",
+    "openpose_full",
+    "normalbae",
+    ...
+ ]
+"""
+```
+
+## List all available models example
+```python
+modules = requests.get("http://localhost:7860/controlnet/model_list").json()["model_list"]
+"""
+  [
+    "None",
+    "control-lora-canny-rank256 [ec2dbbe4]",
+    "control-lora-depth-rank128 [df51c1c8]",
+    "control-lora-depth-rank256 [9fe0fd3b]",
+    "control-lora-recolor-rank128 [c0bf9b31]",
+    ...
+  ]
+"""
+```
+
+## Generation (txt2img) example
 ```python
 import base64
 import cv2
@@ -32,7 +65,7 @@ unit1 = {
     "threshold_b": 64,
     "weight": 1,
     "module": "canny",
-    "model": "sd15_canny.pth",
+    "model": "control-lora-canny-rank256 [ec2dbbe4]",
     "save_detected_map": True,
     "hr_option": "Both",  # "Both", "High res only", "Low res only"
 }
