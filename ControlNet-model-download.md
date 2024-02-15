@@ -23,6 +23,9 @@ Offers models with various control types not provided in previous collection
 - Softedge
 - Segment animeface
 
+## Animal Openpose
+https://huggingface.co/huchenlei/animal_openpose
+
 ## IPAdapter
 https://huggingface.co/h94/IP-Adapter/tree/main
 
