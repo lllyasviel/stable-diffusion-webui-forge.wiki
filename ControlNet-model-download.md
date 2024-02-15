@@ -24,7 +24,7 @@ Offers models with various control types not provided in previous collection
 - Segment animeface
 
 ## Animal Openpose
-https://huggingface.co/huchenlei/animal_openpose
+https://huggingface.co/huchenlei/animal_openpose/tree/main
 
 ## IPAdapter
 https://huggingface.co/h94/IP-Adapter/tree/main
