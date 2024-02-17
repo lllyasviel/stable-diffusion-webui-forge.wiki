@@ -37,3 +37,6 @@ https://github.com/TencentARC/PhotoMaker#-download-models
 
 ## InstantID
 Follow instruction in https://github.com/Mikubill/sd-webui-controlnet/discussions/2589
+
+## Fooocus Inpaint
+https://huggingface.co/lllyasviel/fooocus_inpaint/resolve/main/inpaint_v26.fooocus.patch
