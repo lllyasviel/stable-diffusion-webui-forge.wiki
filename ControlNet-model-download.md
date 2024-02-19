@@ -2,9 +2,11 @@ This page documents multiple sources of models for the integrated ControlNet ext
 
 ### Introduction
 ControlNets allow yout to guide the image generation with user supplied images. 
-The original implentation with examples can be found [here](https://github.com/lllyasviel/ControlNet). After you download models, please put them under `models/ControlNet`.
+The original implentation with examples can be found in https://github.com/lllyasviel/ControlNet.
 
 ### Installation
+After you download models, please put them under `models/ControlNet`.
+
 ### Stable Diffusion 1.5 / 2.0
 Stable Diffusion 1.5 and Stable Diffusion 2.0 ControlNet models are compatible with each other.
 There are three different type of models available of which one needs to be present for ControlNets to function
