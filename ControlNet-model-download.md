@@ -47,4 +47,4 @@ Other models supported in the ControlNet extension.
 **Fooocus Inpaint [SDXL]**  [patch](https://huggingface.co/lllyasviel/fooocus_inpaint/resolve/main/inpaint_v26.fooocus.patch) - Needs a little more explanation
 
 ### T2I Adapter
-Are they still a thing? https://huggingface.co/TencentARC/T2I-Adapter/tree/main/models
+https://huggingface.co/TencentARC/T2I-Adapter/tree/main/models
