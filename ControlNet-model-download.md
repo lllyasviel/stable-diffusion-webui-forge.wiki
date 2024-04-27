@@ -22,7 +22,8 @@ There is no official SDXL ControlNet model. All models come from Stable Diffusio
 - Stability AI Control LoRA
 - T2I Adapter
 #### [Qinglong's Controllllite SDXL models](https://huggingface.co/bdsqlsz/qinglong_controlnet-lllite/tree/main)
-- Tile realistic(NEW)
+- Normal Dsine(NEW)
+- Tile realistic
 - Tile anime
 - MLSD
 - DW pose
@@ -30,6 +31,12 @@ There is no official SDXL ControlNet model. All models come from Stable Diffusio
 - Recolor Luminance
 - Softedge
 - Segment animeface
+
+#### [TTPLanet Tile Realistic](https://civitai.com/models/330313/ttplanetsdxlcontrolnettilerealistic)
+A realistic tile model trained by community for SDXL.
+
+#### [2vXpSwA7 anystyle cnlllite](https://huggingface.co/2vXpSwA7/iroiro-lora/tree/main/test_controlnet)
+grey2color and anystyle
 
 ### Extensions
 Other models supported in the ControlNet extension.
